@@ -5,7 +5,7 @@
 주일마다 스탬프가 하나씩 쌓이고 **4개를 모으면 “🎉 샬롬 카페 쿠폰 1장”** 이 발급됩니다.
 
 - 앱 주소: `https://pd15015.github.io/Kyspc-parking/`
-- 현장 QR 카드: `poster.html` (인쇄용 A4) · QR 이미지 `assets/parking-qr.png`
+- 현장 QR 카드: `poster.html` (인쇄용 A4) · QR 이미지 `assets/parking-qr.png` · 카드 이미지 `assets/kyspc-parking-qr-card.png`
 - 백엔드: Google Sheets + Apps Script 웹앱 (`/exec`, 실행: 스크립트 소유자 / 액세스: 모든 사용자)
 - 구글 시트: `KYSPC_주차쿠폰_데이터` (탭 `Members`, `Logs`, `Settings`)
 
