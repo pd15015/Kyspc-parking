@@ -336,7 +336,7 @@
         <button class="btn btn-primary" type="submit" id="identSubmit">내 스탬프 보기</button>
       </div>
     </form>
-    <div id="identErr" class="banner err"></div>
+    <div id="identErr" class="banner"></div>
   </section>
 
   <!-- 스탬프 -->
@@ -354,9 +354,7 @@
     <div id="loadingBox" class="loading" style="display:none;">
       <span class="spinner"></span><span>불러오는 중…</span>
     </div>
-    <div id="loadErrBox" class="banner err" style="margin-top:12px;">
-      불러오지 못했습니다. <button type="button" class="btn btn-ghost" id="retryBtn" style="margin-left:6px;">다시 시도</button>
-    </div>
+    <div id="loadErrBox" class="banner" style="margin-top:12px;"></div>
 
     <button type="button" class="btn btn-primary" id="stampBtn" style="display:none;">스탬프 적립하기</button>
     <button type="button" class="btn btn-ghost" id="refreshBtn" style="display:none;">새로고침</button>
@@ -1117,7 +1115,6 @@ function adminResetAll(){
    ══════════════════════════════════════════════════════════════ */
 function init(){
   $('identForm').addEventListener('submit', onIdentSubmit);
-  $('retryBtn').addEventListener('click', function(){ loadStatus(); });
   $('stampBtn').addEventListener('click', doStamp);
   $('redeemBtn').addEventListener('click', doRedeem);
   $('refreshBtn').addEventListener('click', function(){ setMainBanner(null); loadStatus(); });
