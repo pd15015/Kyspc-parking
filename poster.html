@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주일 주차 스탬프 · 현장 QR 카드 (인쇄용)</title>
+<style>
+  :root{ --green:#0d4640; --deep:#082c2c; --gold:#c39a4a; --paper:#f7f5ef; --ink:#16211f; --soft:#56645c; }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;background:#e9e7e0;color:var(--ink);
+    font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  }
+  .toolbar{
+    position:sticky;top:0;z-index:5;display:flex;gap:8px;justify-content:center;align-items:center;
+    padding:12px;background:#0b2a2c;color:#f4f1e6;font-size:13px;
+  }
+  .toolbar button{
+    font:inherit;font-weight:700;padding:9px 16px;border-radius:10px;border:none;cursor:pointer;
+    background:var(--gold);color:#2c1e04;
+  }
+  .toolbar a{color:#f2dfb5;}
+  .page{display:flex;justify-content:center;padding:22px 12px 50px;}
+  .poster{
+    width:210mm;min-height:297mm;background:var(--paper);border-radius:6px;overflow:hidden;
+    box-shadow:0 16px 44px rgba(0,0,0,.18);padding:14mm 14mm 12mm;display:flex;flex-direction:column;align-items:center;text-align:center;
+  }
+  .head{width:100%;background:linear-gradient(155deg,#0f3a40,#081d29);border-radius:7mm;padding:9mm 8mm 8mm;color:#f4f1e6;text-align:center;}
+  .head img{height:18mm;width:auto;display:block;margin:0 auto 6mm;}
+  .head .badge{display:inline-block;font-size:11pt;font-weight:700;letter-spacing:.08em;color:#2c1e04;background:var(--gold);padding:2mm 5mm;border-radius:99px;margin-bottom:4mm;}
+  .head h1{font-family:'Noto Serif KR',serif;font-weight:900;font-size:36pt;margin:0 0 2mm;letter-spacing:-.01em;}
+  .head p{margin:0;font-size:13pt;color:rgba(244,241,230,.82);}
+  .qrbox{margin:9mm 0 7mm;padding:6mm;background:#fff;border:0.4mm solid #e2e0d6;border-radius:7mm;box-shadow:0 5mm 14mm rgba(16,31,28,.10);}
+  .qrbox img{width:120mm;height:120mm;display:block;}
+  .how{font-size:15pt;font-weight:700;margin:0 0 3mm;}
+  .reward{font-family:'Noto Serif KR',serif;font-size:19pt;font-weight:900;color:#7a5a20;margin:0 0 6mm;}
+  .steps{list-style:none;margin:0 0 auto;padding:0;display:grid;gap:2.5mm;text-align:left;font-size:12.5pt;color:var(--soft);}
+  .steps li{display:flex;gap:3mm;align-items:flex-start;}
+  .steps .n{flex:0 0 auto;width:7mm;height:7mm;border-radius:50%;background:#f5ead1;color:#7a5314;font-weight:900;font-size:10pt;display:flex;align-items:center;justify-content:center;margin-top:.4mm;}
+  .steps b{color:var(--ink);}
+  .url{margin-top:7mm;font-size:11pt;color:#7a5a20;background:#f3e9d4;padding:2.5mm 6mm;border-radius:3mm;word-break:break-all;}
+  .foot{margin-top:5mm;font-family:'Noto Serif KR',serif;font-size:11pt;color:#87938c;}
+  @media print{
+    body{background:#fff;}
+    .toolbar{display:none;}
+    .page{padding:0;}
+    .poster{box-shadow:none;border-radius:0;width:auto;min-height:auto;padding:10mm;page-break-inside:avoid;}
+    @page{size:A4 portrait;margin:0;}
+  }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <span>주차장 게시용 QR 카드</span>
+  <button type="button" onclick="window.print()">인쇄하기 (A4)</button>
+  <a href="index.html">앱 열기</a>
+</div>
+
+<div class="page">
+  <div class="poster">
+    <div class="head">
+      <img src="assets/kyspc-logo.png" alt="코이노스영생장로교회 KYSPC">
+      <div class="badge">KYSPC · 주일 주차</div>
+      <h1>주일 주차 스탬프</h1>
+      <p>예배 후 여기서 스캔하고 스탬프를 받으세요</p>
+    </div>
+
+    <div class="qrbox">
+      <img src="assets/parking-qr.png" alt="주일 주차 스탬프 QR 코드">
+    </div>
+
+    <p class="how">스캔 → 이름 · 전화번호 뒤 4자리 입력 → 스탬프 적립</p>
+    <p class="reward">주일 1일 1회 · 4번 모으면 샬롬 카페 쿠폰 1장!</p>
+
+    <ul class="steps">
+      <li><span class="n">1</span><span><b>주일 예배 후</b> 주차장에서 카메라로 QR을 비춥니다. (주일에만 적립됩니다)</span></li>
+      <li><span class="n">2</span><span>처음 한 번만 <b>이름과 전화번호</b>를 입력하면, 다음 주일부터는 버튼 한 번으로 적립됩니다.</span></li>
+      <li><span class="n">3</span><span>스탬프 <b>4개</b>를 모으면 <b>샬롬 카페 쿠폰 1장</b>이 발급됩니다.</span></li>
+      <li><span class="n">4</span><span>카페에서 쿠폰을 사용한 뒤 <b>“쿠폰 사용 완료”</b>를 누르면 스탬프가 0/4로 새로 시작됩니다.</span></li>
+    </ul>
+
+    <div class="url">https://pd15015.github.io/Kyspc-parking/</div>
+    <div class="foot">코이노스영생장로교회 · KYSPC</div>
+  </div>
+</div>
+</body>
+</html>

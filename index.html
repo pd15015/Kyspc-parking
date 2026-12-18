@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c2b33">
+<title>KYSPC 주일 주차 스탬프 · 코이노스영생장로교회</title>
+<meta name="description" content="코이노스영생장로교회(KYSPC) 주일 옆 주차장 스탬프 쿠폰 — 4번 주차하면 샬롬 카페 쿠폰 1장!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16211f;
+    --ink-soft:#4b5b56;
+    --line:#e2e0d6;
+    --paper:#f7f5ef;
+    --card:#ffffff;
+    --green:#0d4640;
+    --green-deep:#082c2c;
+    --navy:#0d2b3c;
+    --gold:#c39a4a;
+    --gold-soft:#f5ead1;
+    --ok:#1f7a52;
+    --ok-bg:#e7f5ee;
+    --danger:#a33b32;
+    --mute:#8b9691;
+    --mute-bg:#efeee8;
+    --shadow:0 10px 30px rgba(16,31,28,.08);
+    --shadow-lg:0 18px 50px rgba(9,27,30,.22);
+    --radius:20px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:'Noto Sans KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 460px at 90% -10%, rgba(195,154,74,.18), transparent 60%),
+      radial-gradient(900px 420px at -10% 8%, rgba(13,70,64,.14), transparent 55%),
+      var(--paper);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.55;
+    min-height:100vh;
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:20px 16px 44px;}
+
+  /* ── 상단 ── */
+  .hero{
+    position:relative;border-radius:26px;padding:22px 22px 22px;color:#f4f1e6;
+    background:
+      radial-gradient(120% 130% at 100% 0%, rgba(195,154,74,.36), transparent 55%),
+      linear-gradient(155deg,#0f3a40 0%, #0b2a36 55%, #081d29 100%);
+    box-shadow:var(--shadow-lg);overflow:hidden;
+  }
+  .hero:after{
+    content:"";position:absolute;inset:-45% -15% auto auto;width:280px;height:280px;
+    background:radial-gradient(circle, rgba(255,255,255,.10), transparent 65%);transform:rotate(12deg);pointer-events:none;
+  }
+  .hero-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px;}
+  .hero-logo{display:block;height:34px;width:auto;max-width:70%;filter:drop-shadow(0 2px 8px rgba(0,0,0,.25));}
+  .admin-link{
+    flex:0 0 auto;border:1px solid rgba(245,234,209,.35);background:rgba(245,234,209,.10);
+    color:#f5ead1;font:inherit;font-size:12px;font-weight:700;letter-spacing:.02em;
+    padding:7px 12px;border-radius:999px;cursor:pointer;backdrop-filter:blur(4px);
+  }
+  .admin-link:active{transform:scale(.97);}
+  .hero .kicker{
+    display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.12em;
+    color:#f2dfb5;background:rgba(195,154,74,.22);border:1px solid rgba(242,223,181,.32);
+    padding:3px 10px;border-radius:999px;margin-bottom:10px;
+  }
+  .hero h1{font-family:'Noto Serif KR','Noto Sans KR',serif;font-size:27px;line-height:1.3;margin:0 0 8px;font-weight:900;letter-spacing:-.015em;}
+  .hero p{margin:0;font-size:13.5px;color:rgba(244,241,230,.80);line-height:1.62;}
+  .hero .notice{
+    display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:5px 11px;border-radius:999px;
+    font-size:11.5px;font-weight:700;color:#f6e3bd;background:rgba(195,154,74,.18);border:1px solid rgba(246,227,189,.30);
+  }
+
+  /* ── 카드 ── */
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 18px;margin-top:16px;box-shadow:var(--shadow);
+  }
+  .card-head{display:flex;align-items:center;gap:9px;margin-bottom:14px;}
+  .step-no{
+    width:24px;height:24px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:var(--green);color:#fff;font-size:12px;font-weight:700;
+  }
+  .card-head h2{font-size:15.5px;margin:0;font-weight:700;letter-spacing:-.01em;}
+  .card-head .hint{margin-left:auto;font-size:11.5px;color:var(--mute);}
+
+  /* ── 본인 확인 ── */
+  .field{margin-top:11px;}
+  .field label{display:block;font-size:12.5px;font-weight:700;color:var(--ink-soft);margin-bottom:6px;}
+  .field input{
+    width:100%;font:inherit;font-size:16px;padding:13px 14px;border-radius:14px;
+    border:1.5px solid var(--line);background:#fdfcf8;color:var(--ink);outline:none;
+    transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .field input:focus{border-color:var(--green);box-shadow:0 0 0 4px rgba(13,70,64,.12);background:#fff;}
+  .field .sub{font-size:11.5px;color:var(--mute);margin-top:6px;}
+  .btn{
+    font:inherit;font-weight:700;border:none;border-radius:14px;cursor:pointer;transition:transform .1s ease, opacity .15s ease, box-shadow .15s ease;
+  }
+  .btn:active{transform:scale(.985);}
+  .btn-primary{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    width:100%;padding:15px 18px;font-size:16px;color:#fff;
+    background:linear-gradient(150deg,#12655a,#0c433c);
+    box-shadow:0 10px 22px rgba(12,67,60,.28);
+  }
+  .btn-primary[disabled]{opacity:.55;cursor:default;box-shadow:none;}
+  .btn-gold{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:15px 18px;font-size:16px;
+    color:#3a2805;background:linear-gradient(150deg,#f3d998,#d6ab55);box-shadow:0 10px 22px rgba(163,122,42,.32);
+  }
+  .btn-ghost{
+    display:inline-flex;align-items:center;justify-content:center;padding:9px 13px;font-size:12.5px;
+    color:var(--ink-soft);background:#f6f4ec;border:1px solid var(--line);
+  }
+  .btn-danger-soft{
+    display:inline-flex;align-items:center;justify-content:center;padding:7px 10px;font-size:11.5px;color:var(--danger);
+    background:#fbeeec;border:1px solid #f0d2ce;border-radius:10px;
+  }
+  .btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+  .mt12{margin-top:12px;}
+
+  .who{
+    display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+    background:linear-gradient(150deg,#f3f8f5,#eef5f2);border:1px solid #d9e8e2;border-radius:16px;padding:13px 14px;
+  }
+  .who .avatar{
+    width:42px;height:42px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(150deg,#12655a,#0c433c);color:#fff;font-family:'Noto Serif KR',serif;font-weight:900;font-size:18px;
+  }
+  .who .who-name{font-size:16px;font-weight:700;line-height:1.3;}
+  .who .who-phone{font-size:12px;color:var(--ink-soft);}
+  .who .btn-ghost{margin-left:auto;}
+
+  /* ── 스탬프 카드 ── */
+  .stamp-card{
+    position:relative;border-radius:22px;padding:20px 16px 18px;margin-top:4px;
+    background:
+      radial-gradient(120% 120% at 100% 0%, rgba(195,154,74,.16), transparent 55%),
+      linear-gradient(160deg,#0e3a44 0%, #0a2b38 60%, #08202c 100%);
+    color:#f4f1e6;box-shadow:var(--shadow-lg);overflow:hidden;
+  }
+  .stamp-card .sc-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:4px;}
+  .stamp-card .sc-title{font-family:'Noto Serif KR',serif;font-size:18px;font-weight:900;letter-spacing:-.01em;}
+  .stamp-card .sc-count{font-size:20px;font-weight:900;color:#f2dfb5;}
+  .stamp-card .sc-count small{font-size:12px;font-weight:700;color:rgba(244,241,230,.65);}
+  .stamp-card .sc-sub{font-size:12px;color:rgba(244,241,230,.72);margin-bottom:16px;}
+
+  .stamps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+  .stamp{
+    position:relative;aspect-ratio:1/1;border-radius:50%;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:2px;
+    background:rgba(255,255,255,.06);border:2px dashed rgba(242,223,181,.35);
+    color:rgba(242,223,181,.42);transition:transform .25s ease;
+  }
+  .stamp .ico{font-size:22px;line-height:1;}
+  .stamp .no{font-size:11px;font-weight:700;letter-spacing:.06em;}
+  .stamp.on{
+    background:radial-gradient(circle at 35% 30%, #fbe9b9, #e2b862 62%, #c1933f);
+    border:2px solid #f5d993;color:#3a2805;
+    box-shadow:0 8px 20px rgba(0,0,0,.30), inset 0 2px 0 rgba(255,255,255,.55);
+    animation:stampPop .38s cubic-bezier(.2,1.5,.4,1);
+  }
+  .stamp.on .no{color:rgba(58,40,5,.7);}
+  @keyframes stampPop{0%{transform:scale(.6);opacity:.4;}100%{transform:scale(1);opacity:1;}}
+
+  .sc-progress{height:8px;border-radius:999px;background:rgba(255,255,255,.12);margin-top:16px;overflow:hidden;}
+  .sc-progress > i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#e2b862,#f5d993);transition:width .35s ease;}
+  .sc-msg{margin-top:12px;font-size:12.5px;color:#f2dfb5;min-height:18px;font-weight:500;}
+  .stamp-card .btn-primary{margin-top:14px;background:linear-gradient(150deg,#e2b862,#c1933f);color:#2c1e04;box-shadow:0 10px 22px rgba(0,0,0,.28);}
+  .stamp-card .btn-primary[disabled]{background:rgba(255,255,255,.16);color:rgba(244,241,230,.72);}
+  .stamp-card .btn-ghost{margin-top:10px;width:100%;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#f4f1e6;}
+
+  /* ── 쿠폰 ── */
+  .coupon{
+    position:relative;margin-top:16px;border-radius:22px;padding:22px 18px 20px;overflow:hidden;
+    background:
+      radial-gradient(120% 140% at 100% 0%, rgba(255,255,255,.55), transparent 45%),
+      linear-gradient(150deg,#fbe7b5 0%, #f0c97a 48%, #dfaa52 100%);
+    border:1.5px solid #f6dd9e;box-shadow:0 18px 44px rgba(157,112,34,.30);color:#3a2805;
+    animation:couponIn .5s cubic-bezier(.2,1.1,.3,1);
+  }
+  @keyframes couponIn{0%{transform:translateY(10px) scale(.97);opacity:0;}100%{transform:none;opacity:1;}}
+  .coupon:before,.coupon:after{
+    content:"";position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--paper);transform:translateY(-50%);
+  }
+  .coupon:before{left:-11px;}
+  .coupon:after{right:-11px;}
+  .coupon .cp-kicker{font-size:11.5px;font-weight:900;letter-spacing:.12em;color:#7a5314;margin-bottom:6px;}
+  .coupon .cp-title{font-family:'Noto Serif KR',serif;font-size:24px;font-weight:900;line-height:1.3;margin:0 0 6px;}
+  .coupon .cp-desc{font-size:13px;color:#5c410f;margin:0 0 14px;line-height:1.55;}
+  .coupon .cp-dash{border:none;border-top:1.5px dashed rgba(122,83,20,.35);margin:0 0 14px;}
+  .coupon .btn-gold{background:linear-gradient(150deg,#123f3a,#0a2b2b);color:#fbe9b9;box-shadow:0 10px 22px rgba(10,43,43,.30);}
+  .coupon .cp-small{font-size:11.5px;color:#7a5314;margin-top:10px;text-align:center;}
+
+  /* ── 안내 ── */
+  .steps{list-style:none;margin:0;padding:0;display:grid;gap:9px;}
+  .steps li{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink-soft);}
+  .steps b{color:var(--ink);font-weight:700;}
+  .steps .dot{
+    flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--gold-soft);color:#7a5314;
+    display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;margin-top:1px;
+  }
+  .foot{margin-top:22px;text-align:center;font-size:11.5px;color:var(--mute);line-height:1.7;}
+  .foot a{color:var(--green);font-weight:700;text-decoration:none;cursor:pointer;}
+
+  .banner{
+    margin-top:12px;padding:11px 14px;border-radius:14px;font-size:13px;font-weight:500;display:none;
+  }
+  .banner.ok{display:block;background:var(--ok-bg);color:#155e3f;border:1px solid #c6e6d5;}
+  .banner.err{display:block;background:#fbeeec;color:#8e2f27;border:1px solid #f0d2ce;}
+  .banner.info{display:block;background:#eef5f7;color:#24546a;border:1px solid #d3e4ea;}
+
+  .loading{display:flex;align-items:center;gap:10px;padding:14px 4px;color:var(--ink-soft);font-size:13px;}
+  .spinner{
+    width:18px;height:18px;border-radius:50%;border:2.5px solid #d8e1de;border-top-color:var(--green);
+    animation:spin .8s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg);}}
+
+  /* ── 관리자 ── */
+  .overlay{
+    position:fixed;inset:0;background:rgba(8,22,26,.58);backdrop-filter:blur(3px);
+    display:none;align-items:flex-start;justify-content:center;padding:18px 12px 40px;z-index:50;overflow-y:auto;
+  }
+  .overlay.show{display:flex;}
+  .sheet{
+    width:100%;max-width:980px;background:var(--paper);border-radius:24px;box-shadow:var(--shadow-lg);
+    padding:20px 16px 26px;margin:0 auto;
+  }
+  .sheet-head{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
+  .sheet-head h2{font-size:18px;margin:0;font-family:'Noto Serif KR',serif;font-weight:900;color:var(--ink);}
+  .sheet-head .close{
+    margin-left:auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;
+    font-size:18px;line-height:1;color:var(--ink-soft);cursor:pointer;
+  }
+  .panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 14px;margin-top:12px;box-shadow:var(--shadow);}
+  .panel h3{font-size:13.5px;margin:0 0 10px;color:var(--ink);font-weight:700;}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:9px;}
+  .stat{background:#f8f7f1;border:1px solid var(--line);border-radius:14px;padding:10px 12px;}
+  .stat .n{font-size:18px;font-weight:900;color:var(--green);line-height:1.25;}
+  .stat .l{font-size:11px;color:var(--mute);margin-top:2px;}
+  .toggle-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;}
+  .toggle-row .desc{font-size:11.5px;color:var(--mute);flex:1 1 200px;}
+  .switch{position:relative;width:46px;height:26px;border-radius:999px;background:#d5d7d2;border:none;cursor:pointer;transition:background .2s ease;flex:0 0 auto;}
+  .switch:after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.2);transition:left .2s ease;}
+  .switch.on{background:var(--green);}
+  .switch.on:after{left:23px;}
+  .pin-row{display:flex;gap:8px;flex-wrap:wrap;}
+  .pin-row input{flex:1 1 140px;font:inherit;font-size:16px;padding:12px 13px;border-radius:13px;border:1.5px solid var(--line);background:#fdfcf8;outline:none;letter-spacing:.14em;}
+  .pin-row input:focus{border-color:var(--green);}
+  .pin-row button{flex:0 0 auto;padding:12px 18px;border-radius:13px;background:var(--green);color:#fff;font-weight:700;font-size:14px;border:none;cursor:pointer;}
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;border:1px solid var(--line);}
+  table{border-collapse:collapse;width:100%;font-size:12.5px;min-width:640px;}
+  th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #eeece4;white-space:nowrap;}
+  th{background:#f6f5ef;font-size:11.5px;color:var(--ink-soft);font-weight:700;position:sticky;top:0;}
+  tr:last-child td{border-bottom:none;}
+  td .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;}
+  .pill.stamp{background:#e7f5ee;color:#155e3f;}
+  .pill.redeem{background:#f5ead1;color:#7a5314;}
+  .empty{padding:16px;text-align:center;color:var(--mute);font-size:12.5px;}
+
+  .toast{
+    position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;
+    background:#102a2a;color:#f4f1e6;font-size:13px;font-weight:500;padding:11px 16px;border-radius:13px;
+    box-shadow:0 12px 30px rgba(0,0,0,.3);transition:opacity .2s ease, transform .2s ease;z-index:80;max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  .confirm-overlay{
+    position:fixed;inset:0;background:rgba(8,22,26,.62);display:none;align-items:center;justify-content:center;padding:18px;z-index:70;
+  }
+  .confirm-overlay.show{display:flex;}
+  .confirm-box{width:100%;max-width:360px;background:#fff;border-radius:20px;padding:20px 18px 16px;box-shadow:var(--shadow-lg);}
+  .confirm-box h3{margin:0 0 8px;font-size:16px;font-weight:700;}
+  .confirm-box p{margin:0 0 16px;font-size:13px;color:var(--ink-soft);line-height:1.6;}
+  .confirm-box .row{display:flex;gap:8px;}
+  .confirm-box .row button{flex:1;padding:12px 10px;border-radius:13px;font-weight:700;font-size:14px;border:none;cursor:pointer;}
+  .confirm-box .row .no{background:#f2f0e9;color:var(--ink-soft);}
+  .confirm-box .row .yes{background:var(--green);color:#fff;}
+  .confirm-box .row .yes.warn{background:#a33b32;}
+
+  @media (min-width: 860px){
+    .wrap{padding:30px 20px 56px;}
+    .hero{padding:26px 28px;}
+    .hero h1{font-size:31px;}
+    .card{padding:24px 24px;}
+    .stamp-card{padding:24px 22px 20px;}
+    .stamp .ico{font-size:26px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 상단 -->
+  <header class="hero">
+    <div class="hero-top">
+      <img class="hero-logo" src="assets/kyspc-logo.png" alt="코이노스영생장로교회 KYSPC" width="644" height="163">
+      <button class="admin-link" id="adminBtn" type="button">관리자</button>
+    </div>
+    <span class="kicker">KYSPC · 주일 주차</span>
+    <h1>주일 주차 스탬프</h1>
+    <p>코이노스영생장로교회(KYSPC) 옆 주차장을 주일마다 이용하시는 성도님을 위한 스탬프 카드입니다. 주차 후 현장 QR을 스캔해 적립해 주세요.</p>
+    <span class="notice" id="heroNotice">주일 1일 1회 적립 · 4회 모으면 샬롬 카페 쿠폰 1장</span>
+  </header>
+
+  <!-- 본인 확인 -->
+  <section class="card" id="identCard">
+    <div class="card-head">
+      <span class="step-no">1</span>
+      <h2>본인 확인</h2>
+      <span class="hint">휴대폰에 저장됩니다</span>
+    </div>
+
+    <div id="whoBox" style="display:none;"></div>
+
+    <form id="identForm" autocomplete="on">
+      <div class="field">
+        <label for="nameInput">이름</label>
+        <input id="nameInput" name="name" type="text" inputmode="text" autocomplete="name" maxlength="60" placeholder="예) 홍길동">
+      </div>
+      <div class="field">
+        <label for="phoneInput">전화번호</label>
+        <input id="phoneInput" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="20" placeholder="전화번호 10자리 또는 뒤 4자리">
+        <div class="sub">전화번호 전체(10자리)를 넣거나, 뒤 4자리만 넣어도 됩니다. 두 가지는 같은 분으로 인식됩니다.</div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="submit" id="identSubmit">내 스탬프 보기</button>
+      </div>
+    </form>
+    <div id="identErr" class="banner err"></div>
+  </section>
+
+  <!-- 스탬프 -->
+  <section class="stamp-card" id="stampCard">
+    <div class="sc-top">
+      <span class="sc-title">주일 주차 스탬프 카드</span>
+      <span class="sc-count"><span id="scCount">0</span><small> / <span id="scReq">4</span></small></span>
+    </div>
+    <div class="sc-sub" id="scSub">주일 예배 후 주차장에서 스캔하면 스탬프가 하나씩 쌓입니다.</div>
+
+    <div class="stamps" id="stamps" aria-label="스탬프 4칸"></div>
+    <div class="sc-progress"><i id="scBar"></i></div>
+    <div class="sc-msg" id="scMsg"></div>
+
+    <div id="loadingBox" class="loading" style="display:none;">
+      <span class="spinner"></span><span>불러오는 중…</span>
+    </div>
+    <div id="loadErrBox" class="banner err" style="margin-top:12px;">
+      불러오지 못했습니다. <button type="button" class="btn btn-ghost" id="retryBtn" style="margin-left:6px;">다시 시도</button>
+    </div>
+
+    <button type="button" class="btn btn-primary" id="stampBtn" style="display:none;">스탬프 적립하기</button>
+    <button type="button" class="btn btn-ghost" id="refreshBtn" style="display:none;">새로고침</button>
+  </section>
+
+  <!-- 쿠폰 -->
+  <section class="coupon" id="couponCard" style="display:none;">
+    <div class="cp-kicker">🎉 축하합니다 · STAMP COMPLETE</div>
+    <h2 class="cp-title" id="couponTitle">🎉 샬롬 카페 쿠폰 1장</h2>
+    <p class="cp-desc">스탬프 <b id="couponReq">4</b>개를 모두 모으셨습니다! 아래 버튼을 <b>샬롬 카페</b>에서 보여 주세요.</p>
+    <hr class="cp-dash">
+    <button type="button" class="btn btn-gold" id="redeemBtn">쿠폰 사용 완료 (샬롬카페 확인)</button>
+    <div class="cp-small">카페에서 확인한 뒤 누르면 사용 완료로 기록되고 스탬프가 0/4로 새로 시작합니다.</div>
+  </section>
+
+  <div id="mainBanner" class="banner" style="margin-top:14px;"></div>
+
+  <!-- 안내 -->
+  <section class="card">
+    <div class="card-head">
+      <span class="step-no">?</span>
+      <h2>이용 안내</h2>
+    </div>
+    <ul class="steps">
+      <li><span class="dot">1</span><span><b>주일 예배 후 주차장 QR</b>을 스캔합니다. (평일에는 적립되지 않습니다)</span></li>
+      <li><span class="dot">2</span><span><b>이름과 전화번호</b>를 처음 한 번 입력하면 휴대폰에 저장되어, 다음 주일부터는 버튼 한 번으로 적립됩니다.</span></li>
+      <li><span class="dot">3</span><span><b>주일 1일 1회</b>만 적립됩니다. 같은 날 다시 눌러도 늘지 않습니다.</span></li>
+      <li><span class="dot">4</span><span>스탬프 <b>4개</b>를 모으면 <b>🎉 샬롬 카페 쿠폰 1장</b>이 발급됩니다.</span></li>
+      <li><span class="dot">5</span><span>카페에서 쿠폰을 사용한 뒤 <b>“쿠폰 사용 완료”</b>를 누르면 스탬프가 0/4로 새로 시작됩니다.</span></li>
+    </ul>
+  </section>
+
+  <div class="foot">
+    코이노스영생장로교회 · KYSPC 주일 주차 스탬프<br>
+    <a id="posterLink" href="poster.html" target="_blank" rel="noopener">현장 QR 카드 인쇄용 페이지 열기</a>
+  </div>
+</div>
+
+<!-- 관리자 오버레이 -->
+<div class="overlay" id="adminOverlay" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="관리자">
+    <div class="sheet-head">
+      <h2>관리자</h2>
+      <button type="button" class="close" id="adminClose" aria-label="닫기">×</button>
+    </div>
+
+    <div class="panel" id="adminLoginPanel">
+      <h3>관리자 PIN</h3>
+      <form id="adminLoginForm" class="pin-row">
+        <input id="adminPinInput" type="password" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="PIN">
+        <button type="submit">들어가기</button>
+      </form>
+      <div id="adminLoginErr" class="banner err"></div>
+    </div>
+
+    <div id="adminPanel" style="display:none;">
+      <div class="panel">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+          <h3 style="margin:0;">현황</h3>
+          <button type="button" class="btn btn-ghost" id="adminRefreshBtn" style="margin-left:auto;">새로고침</button>
+        </div>
+        <div class="stats" id="adminStats"></div>
+      </div>
+
+      <div class="panel">
+        <h3>적립 설정</h3>
+        <div class="toggle-row">
+          <button type="button" class="switch" id="sundayToggle" aria-label="주일에만 적립"><span></span></button>
+          <div><b>주일(일요일)에만 적립</b><br><span class="desc">끄면 평일 테스트 때도 스탬프를 적립할 수 있습니다. 운영 때는 켜 두세요.</span></div>
+        </div>
+        <div class="desc" id="adminSettingsNote" style="font-size:11.5px;color:var(--mute);margin-top:10px;"></div>
+      </div>
+
+      <div class="panel">
+        <h3>현장 QR 카드</h3>
+        <div style="font-size:12.5px;color:var(--ink-soft);line-height:1.7;">
+          인쇄용 포스터 페이지: <a href="poster.html" target="_blank" rel="noopener" style="color:var(--green);font-weight:700;">poster.html</a> (인쇄 버튼 포함)<br>
+          QR에 담긴 주소: <span id="adminSiteUrl" style="font-weight:700;color:var(--ink);word-break:break-all;"></span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>성도별 스탬프</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>이름</th><th>전화번호</th><th>스탬프</th><th>누적 주차</th><th>사용 쿠폰</th><th>최근 적립</th><th>관리</th></tr></thead>
+          <tbody id="adminMembersBody"></tbody>
+        </table></div>
+      </div>
+
+      <div class="panel">
+        <h3>최근 적립 · 사용 내역</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>일시</th><th>이름</th><th>구분</th><th>내용</th><th>관리</th></tr></thead>
+          <tbody id="adminLogsBody"></tbody>
+        </table></div>
+      </div>
+
+      <div class="panel">
+        <h3>테스트 기록 정리</h3>
+        <div style="font-size:12.5px;color:var(--ink-soft);line-height:1.65;">개별 기록은 표의 <b>삭제</b> 버튼으로 지울 수 있습니다. 아래 버튼은 모든 성도 스탬프와 내역을 한 번에 지웁니다.</div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-danger-soft" id="adminResetAll" style="padding:11px 14px;font-size:13px;">전체 초기화 (모든 기록 삭제)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 확인창 -->
+<div class="confirm-overlay" id="confirmOverlay">
+  <div class="confirm-box" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <h3 id="confirmTitle">확인</h3>
+    <p id="confirmMsg"></p>
+    <div class="row">
+      <button type="button" class="no" id="confirmNo">취소</button>
+      <button type="button" class="yes" id="confirmYes">확인</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ══════════════════════════════════════════════════════════════
+   설정
+   ══════════════════════════════════════════════════════════════ */
+var API_URL = 'https://script.google.com/macros/s/AKfycbz5Q2a6vb-0ysX2_h7WjWdADWmjezp5bnCVS1AANDnz1dABn4sU_fUp1vDUeSTPjb94/exec';
+var SITE_URL = 'https://pd15015.github.io/Kyspc-parking/';
+var LS_NAME = 'kyspc_parking_name';
+var LS_PHONE = 'kyspc_parking_phone';
+
+var state = {
+  name: '',
+  phone: '',
+  member: null,
+  exists: false,
+  config: null,      // { today, isSunday, sundayOnly, stampsRequired, couponTitle }
+  loading: false,
+  loadFailed: false,
+  busy: false,
+  edit: false,
+  adminPin: '',
+  adminData: null
+};
+
+/* ══════════════════════════════════════════════════════════════
+   유틸
+   ══════════════════════════════════════════════════════════════ */
+function $(id){ return document.getElementById(id); }
+function esc(s){
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+    return ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c];
+  });
+}
+function digitsOnly(s){ return String(s || '').replace(/\D/g, ''); }
+function normPhoneInput(s){
+  var d = digitsOnly(s);
+  if (d.length === 11 && d.charAt(0) === '1') d = d.substring(1);
+  return d;
+}
+function validPhoneDigits(d){ return d.length === 4 || d.length === 10; }
+function prettyPhone(p){
+  var d = digitsOnly(p);
+  if (d.length === 11 && d.charAt(0) === '1') d = d.substring(1);
+  if (d.length === 10) return d.substring(0,3) + '-' + d.substring(3,6) + '-' + d.substring(6);
+  return d;
+}
+function toast(msg){
+  var t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(function(){ t.classList.remove('show'); }, 2600);
+}
+function showBanner(el, type, msg){
+  el.className = 'banner ' + type;
+  if (type === 'err' && el.id === 'loadErrBox') {
+    el.innerHTML = esc(msg) + ' <button type="button" class="btn btn-ghost" id="retryBtn2" style="margin-left:6px;">다시 시도</button>';
+    var b = $('retryBtn2');
+    if (b) b.addEventListener('click', function(){ loadStatus(); });
+    return;
+  }
+  el.textContent = msg;
+}
+function hideBanner(el){ el.className = 'banner'; el.textContent = ''; }
+
+/* ══════════════════════════════════════════════════════════════
+   네트워크: fetch GET(20초) → JSONP → POST
+   ══════════════════════════════════════════════════════════════ */
+function buildQuery(params){
+  var out = [];
+  for (var k in params){
+    if (!Object.prototype.hasOwnProperty.call(params, k)) continue;
+    if (params[k] === undefined || params[k] === null || params[k] === '') continue;
+    out.push(encodeURIComponent(k) + '=' + encodeURIComponent(params[k]));
+  }
+  return out.join('&');
+}
+function getRequest(params){
+  var url = API_URL + '?' + buildQuery(params) + '&_=' + Date.now();
+  var opts = { method: 'GET', mode: 'cors', credentials: 'omit', redirect: 'follow', cache: 'no-store' };
+  var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+  if (ctrl) opts.signal = ctrl.signal;
+  return new Promise(function(resolve, reject){
+    var timer = setTimeout(function(){
+      if (ctrl) { try { ctrl.abort(); } catch(e){} }
+      reject(new Error('timeout'));
+    }, 20000);
+    fetch(url, opts).then(function(r){ clearTimeout(timer); resolve(r); },
+      function(err){ clearTimeout(timer); reject(err); });
+  }).then(function(r){
+    if (!r.ok) throw new Error('http ' + r.status);
+    return r.text();
+  }).then(function(text){
+    var data = JSON.parse(text);
+    if (!data || typeof data.ok === 'undefined') throw new Error('bad response');
+    return data;
+  });
+}
+var jsonpSeq = 0;
+function jsonp(params){
+  return new Promise(function(resolve, reject){
+    var name = '__park' + (++jsonpSeq) + '_' + Date.now();
+    var script = document.createElement('script');
+    var timer = setTimeout(function(){ cleanup(); reject(new Error('timeout')); }, 25000);
+    function cleanup(){
+      clearTimeout(timer);
+      try { delete window[name]; } catch(e){ window[name] = undefined; }
+      if (script.parentNode) script.parentNode.removeChild(script);
+    }
+    window[name] = function(data){ cleanup(); resolve(data); };
+    script.onerror = function(){ cleanup(); reject(new Error('network')); };
+    var p = {};
+    for (var k in params) p[k] = params[k];
+    p.callback = name;
+    script.src = API_URL + '?' + buildQuery(p);
+    document.body.appendChild(script);
+  });
+}
+function postRequest(params){
+  return fetch(API_URL, {
+    method: 'POST', mode: 'cors', credentials: 'omit', redirect: 'follow',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify(params)
+  }).then(function(r){
+    if (!r.ok) throw new Error('http ' + r.status);
+    return r.text();
+  }).then(function(text){
+    var data = JSON.parse(text);
+    if (!data || typeof data.ok === 'undefined') throw new Error('bad response');
+    return data;
+  });
+}
+function readApi(params){
+  return getRequest(params).catch(function(){ return jsonp(params); });
+}
+function sendApi(params){
+  return getRequest(params).catch(function(){
+    return jsonp(params).catch(function(){ return postRequest(params); });
+  });
+}
+
+/* ══════════════════════════════════════════════════════════════
+   상태 적용 · 렌더
+   ══════════════════════════════════════════════════════════════ */
+function applyConfig(data){
+  if (!data || !data.ok) return;
+  state.config = {
+    today: data.today || '',
+    isSunday: !!data.isSunday,
+    sundayOnly: data.sundayOnly !== false,
+    stampsRequired: Number(data.stampsRequired || 4),
+    couponTitle: data.couponTitle || '샬롬 카페 쿠폰 1장'
+  };
+  if (data.member) {
+    state.member = data.member;
+    state.exists = !!data.exists;
+  }
+}
+function requiredStamps(){
+  return (state.config && state.config.stampsRequired) || (state.member && state.member.stamps_required) || 4;
+}
+function couponTitleText(){
+  return (state.config && state.config.couponTitle) || (state.member && state.member.coupon_title) || '샬롬 카페 쿠폰 1장';
+}
+
+function renderAll(){
+  renderHeroNotice();
+  renderIdent();
+  renderStamp();
+  renderCoupon();
+}
+
+function renderHeroNotice(){
+  var el = $('heroNotice');
+  if (!el) return;
+  var req = requiredStamps();
+  var sundayOnly = !state.config || state.config.sundayOnly !== false;
+  el.textContent = (sundayOnly ? '주일 1일 1회 적립 · ' : '평일 테스트 적립 허용 중 · ') + req + '회 모으면 ' + couponTitleText();
+}
+
+function renderIdent(){
+  var who = $('whoBox');
+  var form = $('identForm');
+  if (state.member && state.name && !state.edit) {
+    who.style.display = 'block';
+    form.style.display = 'none';
+    var initial = (state.member.name || state.name || '?').trim().charAt(0) || '?';
+    who.innerHTML =
+      '<div class="who">' +
+        '<div class="avatar">' + esc(initial) + '</div>' +
+        '<div>' +
+          '<div class="who-name">' + esc(state.member.name || state.name) + ' 성도님</div>' +
+          '<div class="who-phone">' + esc(prettyPhone(state.member.phone || state.phone)) + '</div>' +
+        '</div>' +
+        '<button type="button" class="btn btn-ghost" id="changeInfoBtn">정보 변경</button>' +
+      '</div>';
+    $('changeInfoBtn').addEventListener('click', function(){
+      state.edit = true;
+      $('nameInput').value = state.name;
+      $('phoneInput').value = state.phone;
+      renderIdent();
+      $('nameInput').focus();
+    });
+  } else {
+    who.style.display = 'none';
+    form.style.display = 'block';
+    if (!state.name) {
+      $('identSubmit').textContent = '내 스탬프 보기';
+    } else {
+      $('identSubmit').textContent = '적용하기';
+    }
+  }
+}
+
+function stampIconHTML(i, on){
+  if (!on) return '<span class="ico">☕</span><span class="no">' + (i + 1) + '</span>';
+  return '<span class="ico">' + (i === 3 ? '🎁' : '☕') + '</span><span class="no">' + (i + 1) + '</span>';
+}
+
+function renderStamp(){
+  var req = requiredStamps();
+  var stamps = state.member ? Number(state.member.stamps || 0) : 0;
+  var box = $('stamps');
+  var html = '';
+  for (var i = 0; i < req; i++) {
+    html += '<div class="stamp' + (i < stamps ? ' on' : '') + '">' + stampIconHTML(i, i < stamps) + '</div>';
+  }
+  box.innerHTML = html;
+  // 목표 개수가 다를 때는 4칸 그리드로 보기 위해 칸 수 클래스 조정
+  box.style.gridTemplateColumns = 'repeat(' + Math.min(req, 6) + ',1fr)';
+  $('scCount').textContent = stamps;
+  $('scReq').textContent = req;
+  $('scBar').style.width = Math.max(0, Math.min(100, (stamps / req) * 100)) + '%';
+
+  var loadBox = $('loadingBox');
+  var loadErr = $('loadErrBox');
+  var stampBtn = $('stampBtn');
+  var refreshBtn = $('refreshBtn');
+  var msg = $('scMsg');
+  var sub = $('scSub');
+
+  loadBox.style.display = state.loading ? 'flex' : 'none';
+  if (state.loadFailed) {
+    loadErr.className = 'banner err';
+    if (!$('retryBtn2')) {
+      loadErr.innerHTML = '불러오지 못했습니다. <button type="button" class="btn btn-ghost" id="retryBtn2" style="margin-left:6px;">다시 시도</button>';
+      $('retryBtn2').addEventListener('click', function(){ loadStatus(); });
+    }
+  } else {
+    hideBanner(loadErr);
+  }
+
+  if (!state.member) {
+    stampBtn.style.display = 'none';
+    refreshBtn.style.display = 'none';
+    msg.textContent = state.loading ? '' : '이름과 전화번호를 입력하면 내 스탬프가 여기에 보입니다.';
+    sub.textContent = '주일 예배 후 주차장에서 스캔하면 스탬프가 하나씩 쌓입니다.';
+    return;
+  }
+
+  var couponReady = stamps >= req;
+  var stampedToday = !!state.member.stamped_today;
+  var sundayBlocked = state.config && state.config.sundayOnly && !state.config.isSunday;
+
+  refreshBtn.style.display = 'inline-flex';
+  stampBtn.style.display = 'inline-flex';
+
+  if (couponReady) {
+    sub.textContent = '🎉 스탬프를 모두 모으셨습니다! 아래 쿠폰을 확인해 주세요.';
+    msg.textContent = '쿠폰 사용 완료를 누르면 스탬프가 0/' + req + '로 새로 시작합니다.';
+    stampBtn.disabled = true;
+    stampBtn.textContent = '쿠폰 사용 대기 중';
+  } else if (stampedToday) {
+    sub.textContent = '오늘은 이미 적립하셨습니다. 다음 주일에 또 봬요!';
+    msg.textContent = '주일 1일 1회 적립 · 다음 스탬프는 다음 주일부터 적립할 수 있습니다.';
+    stampBtn.disabled = true;
+    stampBtn.textContent = '오늘 적립 완료 ✓';
+  } else if (sundayBlocked) {
+    sub.textContent = '주일(일요일)에만 스탬프를 적립할 수 있습니다.';
+    msg.textContent = '오늘은 주일이 아닙니다. 주일 예배 후 다시 스캔해 주세요.';
+    stampBtn.disabled = true;
+    stampBtn.textContent = '주일에 적립할 수 있어요';
+  } else {
+    sub.textContent = '아래 버튼을 누르면 스탬프가 1개 적립됩니다.';
+    msg.textContent = '현재 ' + stamps + '/' + req + ' · 적립하면 ' + (stamps + 1) + '/' + req + '가 됩니다.';
+    stampBtn.disabled = state.busy;
+    stampBtn.textContent = state.busy ? '적립하는 중…' : '스탬프 적립하기';
+  }
+}
+
+function renderCoupon(){
+  var req = requiredStamps();
+  var stamps = state.member ? Number(state.member.stamps || 0) : 0;
+  var couponReady = !!state.member && (state.member.coupon_ready || stamps >= req);
+  var card = $('couponCard');
+  card.style.display = couponReady ? 'block' : 'none';
+  if (couponReady) {
+    $('couponTitle').textContent = '🎉 ' + couponTitleText();
+    $('couponReq').textContent = req;
+  }
+  $('redeemBtn').disabled = state.busy;
+}
+
+function setMainBanner(type, msg){
+  var el = $('mainBanner');
+  if (!type) { hideBanner(el); return; }
+  showBanner(el, type, msg);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   본인 확인 · 상태 조회
+   ══════════════════════════════════════════════════════════════ */
+function loadStatus(){
+  state.loading = true;
+  state.loadFailed = false;
+  renderAll();
+  var params = { api: 'status' };
+  if (state.name && state.phone) { params.name = state.name; params.phone = state.phone; }
+  return readApi(params).then(function(data){
+    state.loading = false;
+    if (!data || !data.ok) throw new Error((data && data.error) || 'load failed');
+    applyConfig(data);
+    if (!data.member && state.name && state.phone) {
+      state.member = null;
+      state.exists = false;
+    }
+    renderAll();
+    return data;
+  }).catch(function(){
+    state.loading = false;
+    state.loadFailed = true;
+    renderAll();
+  });
+}
+
+function onIdentSubmit(ev){
+  ev.preventDefault();
+  hideBanner($('identErr'));
+  var name = $('nameInput').value.replace(/\s+/g, ' ').trim();
+  var phoneDigits = normPhoneInput($('phoneInput').value);
+  if (!name) { showBanner($('identErr'), 'err', '이름을 입력해 주세요.'); $('nameInput').focus(); return; }
+  if (!phoneDigits) { showBanner($('identErr'), 'err', '전화번호를 입력해 주세요.'); $('phoneInput').focus(); return; }
+  if (!validPhoneDigits(phoneDigits)) {
+    showBanner($('identErr'), 'err', '전화번호는 숫자 10자리 또는 뒤 4자리를 입력해 주세요.');
+    $('phoneInput').focus();
+    return;
+  }
+  state.name = name;
+  state.phone = phoneDigits;
+  state.edit = false;
+  state.member = null;
+  try {
+    localStorage.setItem(LS_NAME, state.name);
+    localStorage.setItem(LS_PHONE, state.phone);
+  } catch(e){}
+  setMainBanner(null);
+  loadStatus().then(function(data){
+    if (data && data.keyError) {
+      showBanner($('identErr'), 'err', data.keyError);
+    }
+  });
+}
+
+/* ══════════════════════════════════════════════════════════════
+   스탬프 적립
+   ══════════════════════════════════════════════════════════════ */
+function doStamp(){
+  if (state.busy || !state.member) return;
+  var before = Number(state.member.stamps || 0);
+  state.busy = true;
+  setMainBanner(null);
+  renderStamp();
+  sendApi({ api: 'stamp', name: state.name, phone: state.phone }).then(function(data){
+    state.busy = false;
+    if (data && data.member) {
+      state.member = data.member;
+      state.exists = true;
+    }
+    if (data && data.ok) {
+      if (data.couponIssued) {
+        setMainBanner('ok', data.message);
+        renderAll();
+        // 쿠폰 카드로 부드럽게 스크롤
+        try { $('couponCard').scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch(e){}
+      } else {
+        setMainBanner('ok', data.message || ('스탬프 ' + (before + 1) + ' 적립 완료!'));
+        renderAll();
+      }
+      toast(data.message || '스탬프가 적립되었습니다.');
+    } else {
+      setMainBanner('err', (data && data.error) || '적립하지 못했습니다. 잠시 후 다시 시도해 주세요.');
+      renderAll();
+    }
+  }).catch(function(){
+    state.busy = false;
+    setMainBanner('err', '적립하지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.');
+    renderAll();
+  });
+}
+
+/* ══════════════════════════════════════════════════════════════
+   쿠폰 사용 완료
+   ══════════════════════════════════════════════════════════════ */
+var confirmCb = null;
+function askConfirm(opts, cb){
+  $('confirmTitle').textContent = opts.title || '확인';
+  $('confirmMsg').textContent = opts.message || '';
+  var yes = $('confirmYes');
+  yes.textContent = opts.yes || '확인';
+  yes.className = 'yes' + (opts.warn ? ' warn' : '');
+  $('confirmNo').textContent = opts.no || '취소';
+  confirmCb = cb;
+  $('confirmOverlay').classList.add('show');
+}
+function closeConfirm(ok){
+  $('confirmOverlay').classList.remove('show');
+  var cb = confirmCb;
+  confirmCb = null;
+  if (ok && cb) cb();
+}
+function doRedeem(){
+  if (state.busy || !state.member) return;
+  askConfirm({
+    title: '쿠폰 사용 완료',
+    message: '샬롬 카페에서 쿠폰을 확인하셨나요?\n\n확인을 누르면 쿠폰이 사용 완료로 기록되고 스탬프가 0/' + requiredStamps() + '로 새로 시작합니다.',
+    yes: '사용 완료',
+    no: '취소'
+  }, function(){
+    state.busy = true;
+    renderCoupon();
+    sendApi({ api: 'redeem', name: state.name, phone: state.phone }).then(function(data){
+      state.busy = false;
+      if (data && data.member) { state.member = data.member; state.exists = true; }
+      if (data && data.ok) {
+        setMainBanner('ok', data.message || '쿠폰 사용 완료! 스탬프가 새로 시작됩니다.');
+        toast('쿠폰 사용 완료! 스탬프가 0/' + requiredStamps() + '로 새로 시작합니다.');
+        renderAll();
+        try { $('stampCard').scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch(e){}
+      } else {
+        setMainBanner('err', (data && data.error) || '처리하지 못했습니다.');
+        renderAll();
+      }
+    }).catch(function(){
+      state.busy = false;
+      setMainBanner('err', '처리하지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.');
+      renderAll();
+    });
+  });
+}
+
+/* ══════════════════════════════════════════════════════════════
+   관리자
+   ══════════════════════════════════════════════════════════════ */
+function openAdmin(){
+  $('adminOverlay').classList.add('show');
+  $('adminOverlay').setAttribute('aria-hidden', 'false');
+  $('adminSiteUrl').textContent = SITE_URL;
+  if (state.adminPin) {
+    loadAdmin();
+  } else {
+    $('adminLoginPanel').style.display = 'block';
+    $('adminPanel').style.display = 'none';
+    $('adminPinInput').value = '';
+    hideBanner($('adminLoginErr'));
+    setTimeout(function(){ try { $('adminPinInput').focus(); } catch(e){} }, 60);
+  }
+}
+function closeAdmin(){
+  $('adminOverlay').classList.remove('show');
+  $('adminOverlay').setAttribute('aria-hidden', 'true');
+}
+function adminLoginSubmit(ev){
+  ev.preventDefault();
+  hideBanner($('adminLoginErr'));
+  var pin = $('adminPinInput').value.trim();
+  if (!pin) { showBanner($('adminLoginErr'), 'err', 'PIN을 입력해 주세요.'); return; }
+  state.adminPin = pin;
+  loadAdmin(true);
+}
+function loadAdmin(fromLogin){
+  if (!state.adminPin) return;
+  $('adminRefreshBtn').disabled = true;
+  readApi({ api: 'admin_list', pin: state.adminPin }).then(function(data){
+    $('adminRefreshBtn').disabled = false;
+    if (!data || !data.ok) {
+      if (fromLogin || !state.adminData) {
+        state.adminPin = '';
+        $('adminLoginPanel').style.display = 'block';
+        $('adminPanel').style.display = 'none';
+        showBanner($('adminLoginErr'), 'err', (data && data.error) || 'PIN이 맞지 않습니다.');
+      } else {
+        toast((data && data.error) || '불러오지 못했습니다.');
+      }
+      return;
+    }
+    state.adminData = data;
+    $('adminLoginPanel').style.display = 'none';
+    $('adminPanel').style.display = 'block';
+    renderAdmin();
+  }).catch(function(){
+    $('adminRefreshBtn').disabled = false;
+    if (fromLogin) showBanner($('adminLoginErr'), 'err', '불러오지 못했습니다. 인터넷 연결을 확인해 주세요.');
+    else toast('불러오지 못했습니다.');
+  });
+}
+function renderAdmin(){
+  var d = state.adminData;
+  if (!d) return;
+  var s = d.stats || {};
+  $('adminStats').innerHTML =
+    statCard(s.members, '등록 성도') +
+    statCard(s.totalParks, '누적 주차') +
+    statCard(s.activeCoupons, '사용 가능 쿠폰') +
+    statCard(s.couponsRedeemed, '사용 완료 쿠폰') +
+    statCard(s.stampsHeld, '모인 스탬프') +
+    statCard(s.stampsToday, '오늘 적립') +
+    statCard(s.logs, '전체 내역');
+
+  var set = d.settings || {};
+  var sw = $('sundayToggle');
+  sw.className = 'switch' + (set.sunday_only ? ' on' : '');
+  sw.setAttribute('aria-pressed', set.sunday_only ? 'true' : 'false');
+  $('adminSettingsNote').textContent =
+    '현재 설정: ' + (set.sunday_only ? '주일(일요일)에만 적립' : '평일에도 적립 허용 (테스트 모드)') +
+    ' · 목표 스탬프 ' + set.stamps_required + '개 · 쿠폰 이름 “' + set.coupon_title + '” — 목표 수·쿠폰 이름은 시트 Settings에서 바꿀 수 있습니다.' +
+    ' (오늘 ' + d.today + (d.isSunday ? ' · 주일' : ' · 주일 아님') + ')';
+
+  var mb = $('adminMembersBody');
+  if (!d.members || !d.members.length) {
+    mb.innerHTML = '<tr><td colspan="7"><div class="empty">아직 스탬프를 적립한 성도가 없습니다.</div></td></tr>';
+  } else {
+    var rows = '';
+    d.members.forEach(function(m){
+      rows += '<tr>' +
+        '<td><b>' + esc(m.name) + '</b></td>' +
+        '<td>' + esc(prettyPhone(m.phone)) + '</td>' +
+        '<td>' + esc(m.stamps) + ' / ' + esc(m.stamps_required) + (m.coupon_ready ? ' 🎉' : '') + '</td>' +
+        '<td>' + esc(m.total_parks) + '</td>' +
+        '<td>' + esc(m.coupons_redeemed) + '</td>' +
+        '<td>' + esc(m.last_park_date || '-') + '</td>' +
+        '<td><button type="button" class="btn btn-danger-soft" data-del-member="' + esc(m.member_key) + '" data-name="' + esc(m.name) + '">삭제</button></td>' +
+      '</tr>';
+    });
+    mb.innerHTML = rows;
+  }
+
+  var lb = $('adminLogsBody');
+  if (!d.logs || !d.logs.length) {
+    lb.innerHTML = '<tr><td colspan="5"><div class="empty">적립·사용 내역이 없습니다.</div></td></tr>';
+  } else {
+    var lrows = '';
+    d.logs.forEach(function(l){
+      var isRedeem = l.action === 'REDEEM';
+      lrows += '<tr>' +
+        '<td>' + esc(l.timestamp) + '</td>' +
+        '<td>' + esc(l.name) + '</td>' +
+        '<td><span class="pill ' + (isRedeem ? 'redeem' : 'stamp') + '">' + (isRedeem ? '사용' : '적립') + '</span></td>' +
+        '<td>' + esc(l.note || '') + '</td>' +
+        '<td><button type="button" class="btn btn-danger-soft" data-del-log="' + esc(l.row) + '">삭제</button></td>' +
+      '</tr>';
+    });
+    lb.innerHTML = lrows;
+  }
+
+  // 이벤트 (동적)
+  Array.prototype.forEach.call(mb.querySelectorAll('[data-del-member]'), function(btn){
+    btn.addEventListener('click', function(){
+      var key = btn.getAttribute('data-del-member');
+      var nm = btn.getAttribute('data-name');
+      askConfirm({
+        title: '성도 기록 삭제',
+        message: '“' + nm + '” 성도님의 스탬프와 모든 내역을 지웁니다. 되돌릴 수 없습니다.',
+        yes: '삭제', warn: true
+      }, function(){ adminDelete({ api: 'admin_delete', pin: state.adminPin, member_key: key }); });
+    });
+  });
+  Array.prototype.forEach.call(lb.querySelectorAll('[data-del-log]'), function(btn){
+    btn.addEventListener('click', function(){
+      var row = btn.getAttribute('data-del-log');
+      askConfirm({
+        title: '내역 1건 삭제',
+        message: '이 내역 1건을 지웁니다. 되돌릴 수 없습니다.',
+        yes: '삭제', warn: true
+      }, function(){ adminDelete({ api: 'admin_delete', pin: state.adminPin, log_row: row }); });
+    });
+  });
+}
+function statCard(n, label){
+  return '<div class="stat"><div class="n">' + esc(n == null ? 0 : n) + '</div><div class="l">' + esc(label) + '</div></div>';
+}
+function adminDelete(params){
+  sendApi(params).then(function(data){
+    if (data && data.ok) {
+      toast(data.message || '지웠습니다.');
+      loadAdmin();
+    } else {
+      toast((data && data.error) || '지우지 못했습니다.');
+      loadAdmin();
+    }
+  }).catch(function(){ toast('지우지 못했습니다. 다시 시도해 주세요.'); });
+}
+function adminToggleSunday(){
+  var d = state.adminData;
+  if (!d) return;
+  var cur = !!(d.settings && d.settings.sunday_only);
+  var next = !cur;
+  if (!next) {
+    askConfirm({
+      title: '평일 테스트 적립 허용',
+      message: '주일(일요일)이 아닌 날에도 스탬프를 적립할 수 있게 됩니다. 테스트가 끝나면 다시 켜 두세요.',
+      yes: '끄기(허용)', warn: true
+    }, function(){ adminSetSunday(false); });
+  } else {
+    adminSetSunday(true);
+  }
+}
+function adminSetSunday(v){
+  sendApi({ api: 'admin_settings', pin: state.adminPin, sunday_only: v ? 'true' : 'false' }).then(function(data){
+    if (data && data.ok) {
+      toast('설정을 바꿨습니다: ' + (v ? '주일에만 적립' : '평일에도 적립 허용'));
+      loadAdmin();
+    } else {
+      toast((data && data.error) || '설정을 바꾸지 못했습니다.');
+    }
+  }).catch(function(){ toast('설정을 바꾸지 못했습니다.'); });
+}
+function adminResetAll(){
+  askConfirm({
+    title: '전체 초기화',
+    message: '모든 성도의 스탬프 기록과 적립·사용 내역을 모두 지웁니다. 되돌릴 수 없습니다.',
+    yes: '전체 삭제', warn: true
+  }, function(){ adminDelete({ api: 'admin_delete', pin: state.adminPin, all: 'true' }); });
+}
+
+/* ══════════════════════════════════════════════════════════════
+   초기화
+   ══════════════════════════════════════════════════════════════ */
+function init(){
+  $('identForm').addEventListener('submit', onIdentSubmit);
+  $('retryBtn').addEventListener('click', function(){ loadStatus(); });
+  $('stampBtn').addEventListener('click', doStamp);
+  $('redeemBtn').addEventListener('click', doRedeem);
+  $('refreshBtn').addEventListener('click', function(){ setMainBanner(null); loadStatus(); });
+  $('adminBtn').addEventListener('click', openAdmin);
+  $('adminClose').addEventListener('click', closeAdmin);
+  $('adminLoginForm').addEventListener('submit', adminLoginSubmit);
+  $('adminRefreshBtn').addEventListener('click', function(){ loadAdmin(); });
+  $('sundayToggle').addEventListener('click', adminToggleSunday);
+  $('adminResetAll').addEventListener('click', adminResetAll);
+  $('confirmNo').addEventListener('click', function(){ closeConfirm(false); });
+  $('confirmYes').addEventListener('click', function(){ closeConfirm(true); });
+  $('confirmOverlay').addEventListener('click', function(ev){ if (ev.target === $('confirmOverlay')) closeConfirm(false); });
+  $('adminOverlay').addEventListener('click', function(ev){ if (ev.target === $('adminOverlay')) closeAdmin(); });
+
+  try {
+    var n = localStorage.getItem(LS_NAME) || '';
+    var p = localStorage.getItem(LS_PHONE) || '';
+    if (n && validPhoneDigits(p)) { state.name = n; state.phone = p; }
+  } catch(e){}
+
+  loadStatus();
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+else init();
+</script>
+</body>
+</html>
