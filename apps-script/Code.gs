@@ -175,7 +175,9 @@ function stamp_(params) {
     var stamps = (m ? m.stamps : 0) + 1;
     var totalParks = (m ? m.totalParks : 0) + 1;
     var couponsRedeemed = m ? m.couponsRedeemed : 0;
-    var phoneToStore = ident.phone || (m ? m.phone : '');
+    var phoneToStore = (ident.phone.length === 10)
+      ? ident.phone
+      : ((m && m.phone.length === 10) ? m.phone : ident.phone);
 
     if (m) {
       sheet.getRange(m.rowIndex, 1, 1, MEMBER_HEADERS.length).setValues([[
